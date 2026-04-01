@@ -10,7 +10,6 @@ Text Script → Speech Audio → Lip Sync Processing → Video Rendering → Fin
 
 This repository contains the **backend application, ML pipeline modules, and orchestration logic** required to execute the system either via **API requests or direct pipeline execution**.
 
----
 
 # System Objectives
 
